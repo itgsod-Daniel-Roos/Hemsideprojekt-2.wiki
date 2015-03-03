@@ -8,8 +8,6 @@ _(Skolans kunder)_
 
 ##Delar av menyn:
 
-***
-
 ###Matsedel
 Standard matsedel. Grupperat vecka för vecka.
 
