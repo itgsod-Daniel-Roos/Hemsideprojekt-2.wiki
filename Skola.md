@@ -11,23 +11,12 @@ _(Skolans kunder)_
 ###Matsedel
 Standard matsedel. Grupperat vecka för vecka.
 
-***
-
 ###Galleri
 Som sagt så behövs ett galleri för att kunna lägga till bilder.
 
-***
-
 ###Learnpoint
-
-***
 
 ###Information om skolan
 
-***
-
 ###Kontakta oss
 Google Maps, Telefonnummer, Address,
-
-***
-
