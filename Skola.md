@@ -15,8 +15,10 @@ Standard matsedel. Grupperat vecka för vecka.
 Som sagt så behövs ett galleri för att kunna lägga till bilder.
 
 ###Learnpoint
+För information angående ämnen, omdömmen, o.s.v.
 
 ###Information om skolan
+Kort informationsstycke för nyanlända som kanske söker grundläggande info för sina barn.
 
 ###Kontakta oss
 Google Maps, Telefonnummer, Address,
