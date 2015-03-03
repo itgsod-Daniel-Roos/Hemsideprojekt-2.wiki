@@ -7,11 +7,29 @@ Skolan jag ska arbeta för är en friluftsskola. Det innebär att de kommer vilj
 _(Skolans kunder)_
 
 ##Delar av menyn:
+
+***
+
 ###Matsedel
 Standard matsedel. Grupperat vecka för vecka.
+
+***
+
 ###Galleri
 Som sagt så behövs ett galleri för att kunna lägga till bilder.
+
+***
+
 ###Learnpoint
+
+***
+
 ###Information om skolan
+
+***
+
 ###Kontakta oss
-Google Maps, Telefonnummer, Address, 
+Google Maps, Telefonnummer, Address,
+
+***
+
