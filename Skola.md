@@ -1,3 +1,6 @@
+#Mockup
+http://i.imgur.com/zZwuutG.jpg
+
 #Kundbeskrivning
 _(Kunden skolan)_
 
