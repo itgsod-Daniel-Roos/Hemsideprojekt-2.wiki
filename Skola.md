@@ -9,13 +9,13 @@ Skolan jag ska arbeta för är en friluftsskola. Det innebär att de kommer vilj
 #Scenarios & Personas
 _(Skolans kunder)_
 
-###Scenario #1
+####Scenario #1
 En elevs förälder vill se när klassen ska samlas på onsdag för utflykten. Hon går in på hemsidan och kommer direkt till blogginläggen, där hon snabbt ser vilken tid och vart de ska samlas, enligt det senaste inlägget.
 
-###Scenario #2
+####Scenario #2
 En elev letar efter bilder att lägga upp på sin Facebook-sida och antar att lärarna har tagit några nya bilder som nu ligger på hemsidan. Eleven går in på hemsidan och klickar på "Galleri" och börjar sedan leta.
 
-##Scenario #3
+####Scenario #3
 En elevs farmor ska sitta barnvakt för första gången, och har fått reda på att hon ska hämta eleven på skolan efter 15:00. Eftersom hon inte vet vart skolan ligger så går hon in på hemsidan och trycker på "Information" där det finns en karta från Google Maps.
 
 #Delar av menyn:
